@@ -1,0 +1,71 @@
+name: geoai
+channels:
+  - defaults
+  - conda-forge
+  - pytorch
+
+dependencies:
+  # Core
+  - python=3.11
+  - pip
+  - numpy
+  - pandas
+  - scipy
+  - matplotlib
+  - xarray
+  - numexpr
+
+  # Geospatial core
+  - gdal
+  - rasterio
+  - rioxarray
+  - geopandas
+  - shapely
+  - fiona
+  - pyproj
+  - pyogrio
+  - mapclassify
+  - cartopy
+
+  # Remote sensing / mapping
+  - sentinelhub
+  - earthengine-api
+  - geeadd
+  - geemap
+  - folium
+  - keplergl
+  - utm
+  - geojson
+
+  # Jupyter / notebooks
+  - jupyterlab
+  - ipykernel
+  - ipywidgets
+  - nbformat
+  - nbclient
+  - nbconvert
+  - jupyterlab_server
+  - jupyter_server
+  - notebook-shim
+
+  # Machine learning
+  - scikit-learn
+  - pytorch
+  - torchvision
+  - torchaudio
+  - cpuonly
+
+  # Utilities / plotting / misc
+  - tqdm
+  - plotly
+  - sympy
+
+  # Optional: keep OpenBLAS/nomkl style (can be removed if not desired)
+  - nomkl
+
+  # Dev / tooling via pip
+  - pip:
+      - black
+      - isort
+      - nbstripout
+      - pre-commit
