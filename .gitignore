@@ -1,0 +1,168 @@
+##################################################
+# GEOAI / GEOSPATIAL DATA
+##################################################
+
+# Never commit raw downloaded datasets
+turtle_mountains/data/
+**/data/
+**/raw/
+**/intermediate/
+**/outputs/
+
+# Raster / vector formats (commonly huge)
+*.tif
+*.tiff
+*.img
+*.bil
+*.hdr
+*.flt
+*.grd
+*.nc
+*.hdf
+*.h5
+*.dem
+*.dt0
+*.dt1
+*.dt2
+*.zip
+*.7z
+*.tar
+*.gz
+*.xz
+
+# Shapefile sidecar files
+*.shp
+*.shx
+*.dbf
+*.prj
+*.qpj
+*.cpg
+
+# GeoPackages can be large
+*.gpkg
+
+# ESRI File Geodatabase
+*.gdb/
+*.mdb
+
+##################################################
+# PYTHON / NOTEBOOK ARTIFACTS
+##################################################
+
+# Byte-compiled / cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+# Jupyter runtime files
+.jupyter/
+*.nbconvert.ipynb
+
+# Virtual environments
+env/
+venv/
+ENV/
+.venv/
+
+# Pip/conda caches
+pip-wheel-metadata/
+*.egg-info/
+.eggs/
+.cache/
+.conda/
+conda-meta/
+
+# PyTest / coverage / test artifacts
+htmlcov/
+.tox/
+.nox/
+.coverage
+coverage.xml
+*.cover
+*.py,cover
+tests/__pycache__/
+
+##################################################
+# SECRETS / CONFIG / SECURITY
+##################################################
+
+# Env files & personal configs
+.env
+.env.*
+*.env
+secrets/
+credentials.json
+service_account.json
+*.key
+*.pem
+*.p12
+token.json
+
+##################################################
+# LOGS / TEMP FILES
+##################################################
+
+*.log
+*.tmp
+*.temp
+tmp/
+temp/
+logs/
+
+##################################################
+# IDE / EDITOR ARTIFACTS
+##################################################
+
+# VS Code
+.vscode/
+.code-workspace
+
+# PyCharm / JetBrains
+.idea/
+*.iml
+
+# Spyder / Eclipse / others
+.spyproject
+.project
+.metadata/
+
+##################################################
+# OS-SPECIFIC FILES
+##################################################
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Linux desktop trash
+.Trash-*
+
+##################################################
+# QGIS / GIS SOFTWARE ARTIFACTS
+##################################################
+
+# Safe to ignore — autosaves, temp metadata
+*.qgz~
+*.qgs~
+*.aux.xml
+*.qpj
+
+# QGIS temp directories
+.qgis2/
+.qgis3/
+processing/
+
+# DO NOT ignore normal QGIS project files:
+#   *.qgz   <-- commit these
+#   *.qgs   <-- commit these
+#   *.qml   <-- commit if you want styles
+#   *.sld   <-- optional styles
